@@ -10,3 +10,17 @@
 @media(prefers-reduced-motion:reduce){.gfield-ui *{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
 .gfield-ui .scene img{object-fit:contain}.gfield-ui .scene video{display:none;position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:var(--gf-canvas)}.gfield-ui .scene.has-motion video{display:block}.gfield-ui #motion-control{position:absolute;right:12px;bottom:10px;z-index:1;background:#ffffffec;border:1px solid var(--gf-control-border);border-radius:6px;color:var(--gf-ink);font-size:12px;padding:8px 10px;min-height:44px}.gfield-ui #motion-control[hidden]{display:none}.gfield-ui .scene-source{z-index:1;max-width:calc(100% - 155px)}
 .gfield-ui .scene{aspect-ratio:auto;background:white}.gfield-ui .scene-media{position:relative;aspect-ratio:1.55;background:var(--gf-canvas);overflow:hidden;border-radius:14px 14px 2px 2px}.gfield-ui .scene-caption{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:50px;padding:4px 0;background:white}.gfield-ui .scene-source{position:static;max-width:none;padding:0;background:none}.gfield-ui #motion-control{position:static;background:white}
+/* 첫 화면 다듬기와 쌓기나무 그림 (2026-12-23). 이 줄 아래를 지우면 이전 모양으로 돌아간다. */
+.gfield-ui .site-header{min-height:80px}
+.gfield-ui .hero{padding:24px 0 56px}
+.gfield-ui .hero h1{font-size:clamp(34px,3.7vw,52px);letter-spacing:-.04em;margin-bottom:24px}
+.gfield-ui .program-tabs{margin-bottom:16px}
+.gfield-ui .scene-media{width:100%;max-height:clamp(220px,calc(100dvh - 350px),520px)}
+.gfield-ui .scene-caption{min-height:44px;padding:0}
+.gfield-ui #motion-control{border:0;padding:8px 0;color:var(--gf-muted);text-decoration:underline;text-underline-offset:4px}
+.gfield-ui .scene-info{padding:12px 0 4px}
+.gfield-ui .scene-links{justify-content:flex-start}
+.gfield-ui .cubes{margin:0;max-width:420px}
+.gfield-ui .cubes figcaption{font-size:14px;color:var(--gf-muted);text-align:center}
+@media(max-width:1050px){.gfield-ui .hero h1{font-size:38px}}
+@media(max-width:720px){.gfield-ui .site-header{min-height:64px;padding:8px 0}.gfield-ui .brand span{display:none}.gfield-ui .site-header nav{width:auto;gap:14px}.gfield-ui .hero{padding:8px 0 40px;gap:16px}.gfield-ui .hero h1{font-size:31px;margin-bottom:10px}.gfield-ui .hero-lead{font-size:15px;line-height:1.7;margin:0}.gfield-ui .program-tabs{margin-bottom:12px}.gfield-ui .scene-media{max-height:clamp(170px,calc(100dvh - 520px),320px)}.gfield-ui .cubes{max-width:320px;margin:0 auto}}
